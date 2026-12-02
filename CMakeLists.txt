@@ -1,5 +1,5 @@
 cmake_minimum_required(VERSION 3.8)
-project(xbot_msgs VERSION 1.0.0)
+project(xbot_msgs VERSION 1.0.1)
 
 # find dependencies
 find_package(ament_cmake REQUIRED)
