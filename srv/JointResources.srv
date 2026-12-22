@@ -1,0 +1,8 @@
+# Acquire or release joint resources of the ros_control plugin.
+# ctrl_mode uses the JointCommand bitmask [d k tau v q]
+# (stiffness and damping both map to the Impedance resource).
+string[] name
+uint8[] ctrl_mode
+---
+bool success
+string message

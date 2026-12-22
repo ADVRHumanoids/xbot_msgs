@@ -23,6 +23,8 @@ set(msg_files
   msg/LifecycleEvent.msg
   msg/Fault.msg
   msg/GripperState.msg
+  msg/DeviceResources.msg
+  msg/ResourceState.msg
 )
 
 # Generate services in the 'srv' folder
@@ -40,6 +42,8 @@ set(srv_files
   srv/SetString.srv
   srv/SetBoolList.srv
   srv/SetGripperCommand.srv
+  srv/JointResources.srv
+  srv/GetResourceDescription.srv
 )
 
 rosidl_generate_interfaces(${PROJECT_NAME}
